@@ -15,8 +15,8 @@ in its **features** includes:
 
 for **future** versions Tournament.js wants:
 
-* More tournmanet modes.
+* More tournament modes.
 * More animations beetwen rounds.
 * Efects when a participant win the tournament!
 
-Feel free to help to evolve the library and for add any kind of documentation!
+Feel free to help to evolve the library and add any kind of documentation!
